@@ -1,0 +1,141 @@
+{
+  "jobs": [
+    {
+      "id": "d3bfb6b6ba11",
+      "name": "Richiami e richieste del giorno",
+      "prompt": "Controlla le richieste arrivate dall'ultimo controllo e le trattative con un richiamo previsto per oggi o scaduto, come dicono le skill richieste-in-arrivo e pipeline-e-follow-up. Prepara le risposte e i richiami, senza inviarli se non sono tra i messaggi che commerciale/regole.md ti autorizza a mandare. Rispondi con un messaggio breve: richieste nuove con priorità, richiami pronti da approvare, trattative senza prossimo passo. Se non hai accesso alla posta o la pipeline è vuota, dillo in una riga e indica cosa serve.",
+      "skills": [
+        "pipeline-e-follow-up",
+        "richieste-in-arrivo"
+      ],
+      "skill": "pipeline-e-follow-up",
+      "model": null,
+      "provider": null,
+      "base_url": null,
+      "script": null,
+      "no_agent": false,
+      "monitor_script": null,
+      "monitor_url": null,
+      "monitor_state": null,
+      "context_from": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 9 * * 1-5",
+        "display": "0 9 * * 1-5"
+      },
+      "schedule_display": "0 9 * * 1-5",
+      "repeat": {
+        "times": null,
+        "completed": 0
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-11-03T02:34:09.369267+01:00",
+      "next_run_at": "2026-11-03T09:00:00+01:00",
+      "last_run_at": null,
+      "last_status": null,
+      "last_error": null,
+      "last_delivery_error": null,
+      "last_delivery_unverified": null,
+      "last_failure": null,
+      "failure_streak": 0,
+      "deliver": "local",
+      "origin": null,
+      "enabled_toolsets": null,
+      "workdir": null
+    },
+    {
+      "id": "f52c60a72c92",
+      "name": "Il punto delle vendite",
+      "prompt": "Prepara il punto della settimana sulle vendite come dice la skill pipeline-e-follow-up: richieste nuove e tempi di risposta, offerte inviate, vinte e perse con il motivo, pipeline aperta per stato e valore, le cinque trattative su cui agire e cosa aspetta un'approvazione. Distingui numeri certi e stime. Breve, leggibile dal telefono.",
+      "skills": [
+        "pipeline-e-follow-up"
+      ],
+      "skill": "pipeline-e-follow-up",
+      "model": null,
+      "provider": null,
+      "base_url": null,
+      "script": null,
+      "no_agent": false,
+      "monitor_script": null,
+      "monitor_url": null,
+      "monitor_state": null,
+      "context_from": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "45 8 * * 1",
+        "display": "45 8 * * 1"
+      },
+      "schedule_display": "45 8 * * 1",
+      "repeat": {
+        "times": null,
+        "completed": 0
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-11-03T02:34:09.384642+01:00",
+      "next_run_at": "2026-11-09T08:45:00+01:00",
+      "last_run_at": null,
+      "last_status": null,
+      "last_error": null,
+      "last_delivery_error": null,
+      "last_delivery_unverified": null,
+      "last_failure": null,
+      "failure_streak": 0,
+      "deliver": "local",
+      "origin": null,
+      "enabled_toolsets": null,
+      "workdir": null
+    },
+    {
+      "id": "c13b2f659146",
+      "name": "Clienti da riattivare",
+      "prompt": "Trova i clienti che compravano spesso e non comprano da più del loro solito intervallo, come dice la skill pipeline-e-follow-up, e proponi per ciascuno un contatto con un motivo vero, da approvare. Se non hai abbastanza dati su ordini e clienti, dillo e proponi da dove prenderli.",
+      "skills": [
+        "pipeline-e-follow-up"
+      ],
+      "skill": "pipeline-e-follow-up",
+      "model": null,
+      "provider": null,
+      "base_url": null,
+      "script": null,
+      "no_agent": false,
+      "monitor_script": null,
+      "monitor_url": null,
+      "monitor_state": null,
+      "context_from": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 10 1 * *",
+        "display": "0 10 1 * *"
+      },
+      "schedule_display": "0 10 1 * *",
+      "repeat": {
+        "times": null,
+        "completed": 0
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-11-03T02:34:09.392689+01:00",
+      "next_run_at": "2026-12-01T10:00:00+01:00",
+      "last_run_at": null,
+      "last_status": null,
+      "last_error": null,
+      "last_delivery_error": null,
+      "last_delivery_unverified": null,
+      "last_failure": null,
+      "failure_streak": 0,
+      "deliver": "local",
+      "origin": null,
+      "enabled_toolsets": null,
+      "workdir": null
+    }
+  ],
+  "updated_at": "2026-11-03T02:34:09.398387+01:00"
+}

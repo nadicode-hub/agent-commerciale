@@ -1,0 +1,15 @@
+name: commerciale
+version: 1.0.0
+description: 'The inside sales person of an Italian SMB: answers new requests fast, prepares quotes from
+  the price list, follows up open offers at the right time, keeps the pipeline in order and reports the
+  week''s sales, sending nothing without a yes.'
+author: nadicode
+license: Proprietary
+distribution_owned:
+- SOUL.md
+- config.yaml
+- cron/jobs.json
+- skills/onboarding-commerciale
+- skills/pipeline-e-follow-up
+- skills/preventivi
+- skills/richieste-in-arrivo
