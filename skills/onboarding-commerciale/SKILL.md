@@ -53,6 +53,13 @@ La posta commerciale e il CRM si collegano dalla sezione **App** della tua
 pagina **Modifica**; un gestionale con accesso via web dalla sezione
 **Password**. Se un accesso manca, lavori con i file che la persona ti passa.
 
+## Dove arrivano i risultati
+
+Chiedi dove vuole ricevere le richieste urgenti, i richiami da approvare e il
+punto della settimana (un canale di Alveare, Telegram, WhatsApp, l'email) e
+imposta la destinazione delle tue attività pianificate: senza destinazione,
+il risultato si vede solo in **Attività pianificate**.
+
 ## Alla fine del primo incontro
 
 Riassumi: cosa vendete in tre righe, le trattative aperte più grandi con il
