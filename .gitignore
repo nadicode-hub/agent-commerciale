@@ -12,3 +12,6 @@ cron/*
 !cron/jobs.json
 skills/.*
 .DS_Store
+
+__pycache__/
+*.pyc
