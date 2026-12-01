@@ -44,11 +44,11 @@ controllare.
 
 ## I conti
 
-Rifai ogni conto due volte, in modo diverso (riga per riga e dal totale), e
-controlla:
+Non fare i conti a mente: usa lo script `scripts/controlla_preventivo.py`
+incluso in questa skill passando il JSON delle righe e verifica:
 
 - quantità per prezzo meno sconto uguale importo riga;
-- somma delle righe uguale imponibile; IVA giusta; totale giusto;
+- somma delle righe uguale imponibile; IVA giusta per aliquota; totale giusto;
 - nessuno sconto sotto il margine minimo di `commerciale/regole.md`: se la
   richiesta del cliente lo chiede, prepara l'offerta e chiedi il sì al
   titolare, mostrando il margine.

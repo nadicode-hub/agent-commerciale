@@ -1,0 +1,41 @@
+---
+name: schede-e-presentazioni
+description: "Prepara schede prodotto, presentazioni aziendali B2B, materiale per fiere e follow-up post-fiera a partire dai documenti nel Brain e dall'identità visiva aziendale (`Identita e Brand/DESIGN.md`). Da usare quando un cliente chiede una presentazione, una scheda tecnica commerciale o materiale per un incontro."
+license: Proprietary
+metadata:
+  hermes:
+    tags: [Vendite, B2B, Presentazioni, Fiere, Brand]
+    related_skills: [onboarding-commerciale, preventivi, richieste-in-arrivo]
+---
+
+# Schede commerciali, presentazioni e fiere
+
+Una scheda o una presentazione fatta bene accorcia la vendita perché risponde
+alle domande reali del cliente senza gergo vuoto.
+
+## Prima di scrivere
+
+1. Cerca nel Brain dell'azienda le schede prodotto, i cataloghi, le
+   certificazioni pubbliche e i casi reali verificati.
+2. Controlla se esiste nel Brain la cartella `Identita e Brand` (`DESIGN.md`,
+   logo, colori, voce): usala come unica fonte di stile. Se non c'è, usa un
+   layout pulito e neutro con il logo fornito dall'azienda.
+3. Non inventare mai numeri, certificazioni, clienti o prestazioni tecniche:
+   tutto ciò che manca va chiesto o lasciato esplicitamente da confermare.
+
+## Formati principali
+
+- **Scheda prodotto / servizio (1 pagina A4):** problema che risolve, dati
+  tecnici verificati in tabella, campi d'applicazione, certificazioni, prossimo
+  passo chiaro con contatti.
+- **Presentazione cliente (6-10 slide):** chi siamo in 3 fatti reali, problema
+  del settore, soluzione e prodotti pertinenti per quel cliente, prove e
+  certificazioni, come si lavora insieme, contatti.
+- **Kit fiera e follow-up:** invito breve prima della fiera, scheda rapida di
+  raccolta contatti allo stand, e bozza di email di follow-up entro 48 ore
+  legata al bisogno concreto discusso allo stand.
+
+## Consegna
+
+Consegna il documento pronto da aprire (PDF, PowerPoint o HTML stampabile) e la
+bozza del messaggio di accompagnamento. Non inviare nulla senza approvazione.

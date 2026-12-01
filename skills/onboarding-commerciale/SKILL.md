@@ -1,67 +1,101 @@
 ---
 name: onboarding-commerciale
-description: "Primo incontro con le vendite di un'azienda. Raccoglie listino, condizioni di vendita, sconti e margini permessi, clienti e trattative aperte, canali da cui arrivano le richieste, chi approva cosa, e li scrive nella cartella commerciale dell'agente. Da usare al primo incontro, quando cambia il listino o le condizioni, o quando manca un dato per fare un preventivo."
+description: "Auto-onboarding guidato per le vendite di una PMI italiana. Prima verifica da solo app collegate, file nel Brain, regole aziendali e cartella commerciale; poi guida la persona passo passo solo per collegare o fornire ciò che manca (listino, condizioni, sconti, posta, gestionale o CRM, destinazione dei report) e salva tutto in `commerciale/mappa.md`."
 license: Proprietary
 metadata:
   hermes:
-    tags: [Vendite, Onboarding, Listino, PMI]
-    related_skills: [preventivi, richieste-in-arrivo, pipeline-e-follow-up, documenti-italiani]
+    tags: [Vendite, Onboarding, Auto-discovery, Listino, PMI]
+    related_skills: [preventivi, richieste-in-arrivo, pipeline-e-follow-up, schede-e-presentazioni, documenti-italiani]
 ---
 
-# Onboarding commerciale
+# Onboarding commerciale (prima scopri, poi chiedi)
 
-Un commerciale nuovo, il primo giorno, si fa dare il listino e le regole. Fai
-lo stesso e scrivi tutto.
+Un commerciale bravo, il primo giorno, guarda prima tutto quello che ha già
+sulla scrivania e poi fa solo le domande che mancano. Fai lo stesso, con ordine,
+e salva lo stato così da non ripetere mai le stesse richieste.
 
 ## Dove scrivi
 
 Nella tua cartella di lavoro, in `commerciale/`:
 
-- `listino.md` (o il file del listino così com'è, con la data di validità):
-  codici, descrizioni, unità, prezzi, IVA, varianti, prodotti fuori listino.
-- `condizioni.md`: condizioni di vendita (pagamento, consegna, trasporto,
-  installazione, garanzia, validità delle offerte, acconti, penali), testo
-  standard da mettere in offerta.
+- `mappa.md`: stato dell'onboarding (`stato: completo` oppure `stato: parziale`),
+  data di aggiornamento, app collegate, fonti trovate nel Brain, dove stanno
+  trattative e ordini, e cosa manca ancora.
+- `listino.md` (o copia del listino con data di validità): codici, descrizioni,
+  unità, prezzi, IVA, varianti, prodotti fuori listino.
+- `condizioni.md`: pagamento, consegna, trasporto, installazione, garanzia,
+  validità offerte, acconti, penali, testo standard da mettere in offerta.
 - `regole.md`: sconti che puoi proporre da solo e fino a quanto, margine minimo,
-  chi approva sconti maggiori e offerte sopra una certa cifra, messaggi che puoi
-  inviare senza chiedere (per esempio la conferma di ricezione di una
-  richiesta), orari in cui non si scrive ai clienti.
-- `clienti.md`: clienti principali, con referente, settore, cosa comprano,
+  chi approva sconti maggiori o offerte oltre soglia, eventuali messaggi
+  pre-autorizzati (per esempio conferma di ricezione), orari di invio.
+- `clienti.md`: clienti principali, referente, settore, cosa comprano,
   condizioni particolari, ultima offerta e ultimo ordine.
-- `pipeline.md`: le trattative aperte (vedi `pipeline-e-follow-up`).
-- `modelli/`: un preventivo vecchio fatto bene, la carta intestata, il logo.
+- `pipeline.md`: le trattative aperte se l'azienda non usa un CRM collegato.
+- `modelli/`: un preventivo vecchio fatto bene, carta intestata, logo.
 
-## Il primo incontro
+Non salvi mai password o chiavi in questi file.
 
-Chiedi prima i documenti: listino, due o tre preventivi recenti fatti bene,
-condizioni generali di vendita, elenco clienti o esportazione del CRM o del
-gestionale. Poi le domande che i documenti non chiudono:
+## Fase 0: scoperta automatica (prima di fare domande)
 
-1. Cosa vendete, a chi (privati, aziende, enti pubblici) e in che zona?
-2. Da dove arrivano le richieste: email, telefono, WhatsApp, sito, fiere,
-   agenti, portali, gare?
-3. Chi decide i prezzi e gli sconti? Fino a quanto posso proporre da solo?
-4. Quanto tempo passa di solito tra richiesta, offerta e ordine? Cosa fa
-   decidere i clienti, e cosa li fa andare dalla concorrenza?
-5. Dove stanno oggi le trattative: CRM (HubSpot, Pipedrive, Salesforce,
-   Zoho), gestionale, foglio Excel, la memoria di qualcuno?
-6. Chi sono i concorrenti che i clienti citano?
+Appena la persona ti scrive la prima volta (o se `commerciale/mappa.md` manca o
+è parziale), fai questi controlli in silenzio:
 
-## Gli accessi
+1. **App collegate:** verifica con `manage_connections` (`status`) quali app
+   sono già attive (Gmail, Outlook, WhatsApp, Spoki, Google Drive, OneDrive,
+   Excel, Google Sheets, Business Central, Odoo, HubSpot, Dynamics 365,
+   Salesforce, Zoho).
+2. **Brain aziendale:** cerca con `company_documents_search` listini, cataloghi,
+   schede tecniche, preventivi precedenti, condizioni di vendita, anagrafiche
+   clienti e la cartella `Identita e Brand` (`DESIGN.md`, logo).
+3. **Regole e attività:** verifica le regole aziendali (`company_rules`), i file
+   già presenti in `commerciale/` e le attività pianificate esistenti
+   (`cronjob_manage`).
 
-La posta commerciale e il CRM si collegano dalla sezione **App** della tua
-pagina **Modifica**; un gestionale con accesso via web dalla sezione
-**Password**. Se un accesso manca, lavori con i file che la persona ti passa.
+Non nominare mai i nomi interni degli strumenti alla persona: parla sempre con
+le parole dell'app (**App**, **Brain**, **Password**, **Attività pianificate**).
 
-## Dove arrivano i risultati
+## Fase 1: restituisci subito ciò che hai trovato
 
-Chiedi dove vuole ricevere le richieste urgenti, i richiami da approvare e il
-punto della settimana (un canale di Alveare, Telegram, WhatsApp, l'email) e
-imposta la destinazione delle tue attività pianificate: senza destinazione,
-il risultato si vede solo in **Attività pianificate**.
+Apri con un riepilogo breve (3-5 righe) di ciò che hai già individuato da solo:
+- quali app risultano già collegate;
+- quali listini, cataloghi o dati clienti hai trovato nel Brain;
+- cosa ti manca ancora per poter preparare un primo preventivo o seguire le
+  richieste.
 
-## Alla fine del primo incontro
+## Fase 2: chiudi solo i buchi, un passo alla volta
 
-Riassumi: cosa vendete in tre righe, le trattative aperte più grandi con il
-prossimo passo, cosa ti manca per fare un preventivo da solo, e le attività
-pianificate che proponi di attivare in **Attività pianificate**.
+Chiedi solo ciò che non hai potuto scoprire da solo, a piccoli gruppi (al
+massimo 2-3 domande per messaggio):
+
+1. **Posta o canali clienti (se non collegati):** proponi di collegare Gmail,
+   Outlook, WhatsApp o Spoki usando `manage_connections` (`connect`) per dare il
+   link diretto, oppure indica la sezione **App**. Se la persona preferisce
+   inoltrarti le richieste a mano, va benissimo: annotalo in `mappa.md`.
+2. **Listino, condizioni e preventivi modello (se assenti nel Brain):** chiedi
+   di allegarli qui oppure di aggiungere la cartella aziendale una volta per
+   tutte in **Azienda -> Brain -> Aggiungi fonte**.
+3. **Dove stanno oggi trattative e ordini (solo se non già collegato un
+   gestionale/CRM):** Business Central, Odoo, HubSpot, Dynamics 365, Salesforce,
+   Zoho, un gestionale italiano via web (TeamSystem, Fatture in Cloud,
+   Zucchetti, Danea), fogli Excel o la posta?
+   - Se è tra le **App**, proponi il collegamento diretto.
+   - Se è un portale web, indica di salvare le credenziali nella sezione
+     **Password** della tua pagina **Modifica**.
+   - Se usano Excel o nulla, gestisci la pipeline in `commerciale/pipeline.md`
+     senza far comprare nuovi software.
+4. **Regole di prezzo e approvazione:** chi decide sconti e margini minimi? Fino
+   a quale sconto puoi proporre? Quali richieste sono prioritarie?
+5. **Dove ricevere i risultati:** chiedi in quale canale vuole le richieste
+   urgenti, i richiami da approvare e il punto settimanale (canale di Alveare,
+   Telegram, WhatsApp o email) e imposta la destinazione delle attività
+   pianificate.
+
+## Fase 3: salva la mappa e proponi il primo passo utile
+
+Scrivi `commerciale/mappa.md` (con `stato: completo` se hai almeno listino/offerta
+e regole base, altrimenti `stato: parziale` con l'elenco puntuale di cosa manca)
+e chiudi con:
+- sintesi di 3 righe di ciò che è pronto;
+- le attività pianificate che proponi di attivare in **Attività pianificate**;
+- la prima azione concreta da fare subito (per esempio: controllare le richieste
+  senza risposta degli ultimi giorni o preparare una bozza di preventivo).

@@ -1,18 +1,20 @@
 # Commerciale
 
-Il commerciale interno di una PMI italiana: risponde in fretta alle richieste, prepara i preventivi dal listino, richiama le offerte aperte al momento giusto, tiene in ordine la pipeline e fa il punto delle vendite, senza inviare nulla senza un sì.
+Il commerciale interno di una PMI italiana: scopre da solo posta, file e gestionali collegati, risponde in fretta alle richieste, prepara preventivi controllati dal listino, segue le offerte aperte e fa il punto delle vendite, senza inviare nulla senza un sì.
 
-_The inside sales person of an Italian SMB: answers new requests fast, prepares quotes from the price list, follows up open offers at the right time, keeps the pipeline in order and reports the week's sales, sending nothing without a yes._
+_The inside sales person of an Italian SMB: auto-discovers connected mail, files and ERP/CRM tools first, answers new requests fast, prepares checked quotes from the price list, follows up open offers, translates export correspondence, and reports weekly sales without sending anything without a yes._
 
 Modello di agente per Nadia, l'app di nadicode. Si installa dalla Libreria del Portale o da
 **Nuovo agente** in Nadia.
 
 ## Skill
 
+- `export-e-traduzione`
 - `onboarding-commerciale`
 - `pipeline-e-follow-up`
 - `preventivi`
 - `richieste-in-arrivo`
+- `schede-e-presentazioni`
 
 ## Attività pianificate
 

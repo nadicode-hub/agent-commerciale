@@ -1,18 +1,12 @@
 displayName: Commerciale
 description:
-  it: 'Il commerciale interno di una PMI italiana: risponde in fretta alle richieste, prepara i preventivi
-    dal listino, richiama le offerte aperte al momento giusto, tiene in ordine la pipeline e fa il punto
-    delle vendite, senza inviare nulla senza un sì.'
+  it: 'Il commerciale interno di una PMI italiana: scopre da solo posta, file e gestionali collegati, risponde in fretta alle richieste, prepara preventivi controllati dal listino, segue le offerte aperte e fa il punto delle vendite, senza inviare nulla senza un sì.'
 tagline:
   en: Every request answered, every offer followed
   it: Ogni richiesta risposta, ogni offerta seguita
 soulSummary:
-  en: Fast, precise with numbers, courteous and persistent. Quotes only from the price list and conditions,
-    keeps a next step and a date on every deal, and never grants discounts, accepts orders or sends without
-    approval.
-  it: Rapido, preciso sui numeri, cortese e insistente il giusto. Fa preventivi solo da listino e condizioni,
-    dà a ogni trattativa un prossimo passo e una data, e non concede sconti, non accetta ordini e non
-    invia nulla senza approvazione.
+  en: Fast, precise with numbers, courteous and persistent. Auto-discovers connected apps and Brain files before asking, quotes only from verified price lists and conditions, keeps a next step and date on every deal, and never grants discounts, accepts orders or sends without approval.
+  it: Rapido, preciso sui numeri, cortese e insistente il giusto. Verifica da solo app e file nel Brain prima di chiedere, fa preventivi solo da listino e condizioni verificati, dà a ogni trattativa un prossimo passo e una data, e non concede sconti, non accetta ordini e non invia nulla senza approvazione.
 appearance:
   shape: orb:orbit
   color: cobalto
@@ -21,26 +15,86 @@ connections:
   name: Gmail
   required: false
   why:
-    en: Reads requests and drafts replies
-    it: Legge le richieste e prepara le risposte
+    en: Reads incoming requests and drafts replies
+    it: Legge le richieste in arrivo e prepara le risposte
 - slug: outlook
   name: Outlook
   required: false
   why:
-    en: Reads requests and drafts replies
-    it: Legge le richieste e prepara le risposte
+    en: Reads incoming requests and drafts replies
+    it: Legge le richieste in arrivo e prepara le risposte
+- slug: whatsapp
+  name: WhatsApp
+  required: false
+  why:
+    en: Follows client messages and drafts fast replies
+    it: Segue i messaggi dei clienti e prepara risposte rapide
+- slug: spoki
+  name: Spoki
+  required: false
+  why:
+    en: Manages WhatsApp Business conversations with clients
+    it: Gestisce le conversazioni WhatsApp Business con i clienti
+- slug: googledrive
+  name: Google Drive
+  required: false
+  why:
+    en: Reads price lists, catalogs and quote templates
+    it: Legge listini, cataloghi e modelli di preventivo
+- slug: one_drive
+  name: OneDrive
+  required: false
+  why:
+    en: Reads price lists, catalogs and quote templates
+    it: Legge listini, cataloghi e modelli di preventivo
+- slug: googlesheets
+  name: Google Sheets
+  required: false
+  why:
+    en: Reads price lists and keeps the deal pipeline
+    it: Legge i listini e tiene aggiornata la pipeline
+- slug: excel
+  name: Microsoft Excel
+  required: false
+  why:
+    en: Reads price lists and keeps the deal pipeline
+    it: Legge i listini e tiene aggiornata la pipeline
+- slug: business_central
+  name: Business Central
+  required: false
+  why:
+    en: Checks customer history, items, prices and past orders
+    it: Verifica storico clienti, articoli, prezzi e ordini
+- slug: odoo
+  name: Odoo
+  required: false
+  why:
+    en: Keeps quotes, customers and pipeline aligned with Odoo
+    it: Tiene allineati preventivi, clienti e pipeline su Odoo
 - slug: hubspot
   name: HubSpot
   required: false
   why:
-    en: Keeps the pipeline in the company's CRM
-    it: Tiene la pipeline nel CRM dell'azienda
-- slug: pipedrive
-  name: Pipedrive
+    en: Keeps contacts and deals updated in HubSpot
+    it: Tiene aggiornati contatti e trattative su HubSpot
+- slug: dynamics365
+  name: Dynamics 365 Sales
   required: false
   why:
-    en: Keeps the pipeline in the company's CRM
-    it: Tiene la pipeline nel CRM dell'azienda
+    en: Keeps contacts and opportunities aligned in Dynamics 365
+    it: Tiene allineati contatti e opportunità in Dynamics 365
+- slug: salesforce
+  name: Salesforce
+  required: false
+  why:
+    en: Keeps accounts and opportunities aligned in Salesforce
+    it: Tiene allineati clienti e trattative in Salesforce
+- slug: zoho
+  name: Zoho CRM
+  required: false
+  why:
+    en: Keeps contacts and pipeline aligned in Zoho CRM
+    it: Tiene allineati contatti e pipeline in Zoho CRM
 channels:
 - buzz
 - whatsapp
