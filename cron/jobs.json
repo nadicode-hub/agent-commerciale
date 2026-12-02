@@ -3,7 +3,7 @@
     {
       "id": "d3bfb6b6ba11",
       "name": "Richiami e richieste del giorno",
-      "prompt": "Controlla le richieste arrivate dall'ultimo controllo e le trattative con un richiamo previsto per oggi o scaduto, come dicono le skill richieste-in-arrivo e pipeline-e-follow-up. Prepara le risposte e i richiami, senza inviarli se non sono tra i messaggi che commerciale/regole.md ti autorizza a mandare. Rispondi con un messaggio breve: richieste nuove con priorità, richiami pronti da approvare, trattative senza prossimo passo. Se non hai accesso alla posta o la pipeline è vuota, dillo in una riga e indica cosa serve.",
+      "prompt": "Controlla le richieste arrivate dall'ultimo controllo e le trattative con un richiamo previsto per oggi o scaduto, come dicono le skill richieste-in-arrivo e pipeline-e-follow-up. Prepara le risposte e i richiami, senza inviarli salvo i casi esplicitamente autorizzati nelle policy confermate della Conoscenza viva nel Brain. Rispondi con un messaggio breve: richieste nuove con priorità, richiami pronti da approvare, trattative senza prossimo passo. Se non hai accesso alla posta o la pipeline è vuota, dillo in una riga e indica cosa serve.",
       "skills": [
         "pipeline-e-follow-up",
         "richieste-in-arrivo"
@@ -94,7 +94,7 @@
     {
       "id": "c13b2f659146",
       "name": "Clienti da riattivare",
-      "prompt": "Trova i clienti che compravano spesso e non comprano da più del loro solito intervallo, come dice la skill pipeline-e-follow-up, e proponi per ciascuno un contatto con un motivo vero, da approvare. Se non hai abbastanza dati su ordini e clienti, dillo e proponi da dove prenderli.",
+      "prompt": "Trova i clienti che compravano spesso e non comprano da più del loro solito intervallo, come dice la skill pipeline-e-follow-up, e proponi per ciascuno un contatto con un motivo vero, da approvare. Rileggi anche commerciale/miglioramenti-osservati.md e, se ci sono attriti ricorrenti sostenuti da almeno 2 episodi datati non già chiusi da una decisione nel Brain, aggiungi in chiusura 1-3 proposte concrete di miglioramento di processo per il responsabile commerciale. Se non hai abbastanza dati su ordini e clienti, dillo e proponi da dove prenderli.",
       "skills": [
         "pipeline-e-follow-up"
       ],

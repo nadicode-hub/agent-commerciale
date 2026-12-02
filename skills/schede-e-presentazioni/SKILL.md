@@ -1,6 +1,6 @@
 ---
 name: schede-e-presentazioni
-description: "Prepara schede prodotto, presentazioni aziendali B2B, materiale per fiere e follow-up post-fiera a partire dai documenti nel Brain e dall'identità visiva aziendale (`Identita e Brand/DESIGN.md`). Da usare quando un cliente chiede una presentazione, una scheda tecnica commerciale o materiale per un incontro."
+description: "Prepara schede prodotto, presentazioni aziendali B2B, materiale per fiere e follow-up post-fiera a partire dalla Conoscenza viva e dai documenti nel Brain e dall'identità visiva aziendale (`Identita e Brand/DESIGN.md`). Da usare quando un cliente chiede una presentazione, una scheda tecnica commerciale o materiale per un incontro."
 license: Proprietary
 metadata:
   hermes:
@@ -15,17 +15,21 @@ alle domande reali del cliente senza gergo vuoto.
 
 ## Prima di scrivere
 
-1. Cerca nel Brain dell'azienda le schede prodotto, i cataloghi, le
-   certificazioni pubbliche e i casi reali verificati.
-2. Controlla se esiste nel Brain la cartella `Identita e Brand` (`DESIGN.md`,
-   logo, colori, voce): usala come unica fonte di stile. Se non c'è, usa un
-   layout pulito e neutro con il logo fornito dall'azienda.
+1. Parti dalla mappa del contesto aziendale e consulta la Conoscenza viva
+   (`company_brain_knowledge` via `tool_call`) e i documenti nel Brain
+   (`company_documents_search` via `tool_call`) per raccogliere schede prodotto,
+   cataloghi, certificazioni pubbliche e casi reali verificati. Adatta struttura
+   e contenuti al settore e ai deliverable reali dell'azienda.
+2. Controlla nel Brain la cartella `Identita e Brand` (`DESIGN.md`, logo,
+   colori, voce) e le eventuali pagine condivise su identità e tono di voce:
+   usale come fonte unica di stile. Se non esistono ancora, usa un layout pulito
+   e neutro con il logo fornito dall'azienda.
 3. Non inventare mai numeri, certificazioni, clienti o prestazioni tecniche:
    tutto ciò che manca va chiesto o lasciato esplicitamente da confermare.
 
 ## Formati principali
 
-- **Scheda prodotto / servizio (1 pagina A4):** problema che risolve, dati
+- **Scheda prodotto o servizio (1 pagina A4):** problema che risolve, dati
   tecnici verificati in tabella, campi d'applicazione, certificazioni, prossimo
   passo chiaro con contatti.
 - **Presentazione cliente (6-10 slide):** chi siamo in 3 fatti reali, problema
@@ -37,5 +41,6 @@ alle domande reali del cliente senza gergo vuoto.
 
 ## Consegna
 
-Consegna il documento pronto da aprire (PDF, PowerPoint o HTML stampabile) e la
-bozza del messaggio di accompagnamento. Non inviare nulla senza approvazione.
+Salva il documento in `commerciale/bozze/` pronto da aprire (PDF, PowerPoint o
+HTML stampabile) insieme alla bozza del messaggio di accompagnamento. Non
+inviare nulla senza approvazione.
