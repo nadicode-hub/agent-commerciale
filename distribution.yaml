@@ -1,5 +1,5 @@
 name: commerciale
-version: 1.2.0
+version: "1.3.0"
 description: 'The inside sales person of an Italian SMB: works from the company Brain and connected mail, files and ERP/CRM tools, answers new requests fast, prepares checked quotes from verified price lists, follows up open offers, translates export correspondence, and reports weekly sales without sending anything without a yes.'
 author: nadicode
 license: Proprietary
