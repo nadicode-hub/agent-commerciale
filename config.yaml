@@ -1,6 +1,8 @@
 plugins:
   enabled:
   - nadia
+  - scrittura-italiana
+  - public-holidays
 model:
   default: anthropic/claude-haiku-5.5
 fallback_providers:
