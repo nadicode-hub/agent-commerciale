@@ -1,6 +1,7 @@
 plugins:
   enabled:
   - nadia
+  - databases
   - scrittura-italiana
   - public-holidays
 model:

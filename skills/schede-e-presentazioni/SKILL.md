@@ -5,7 +5,7 @@ license: Proprietary
 metadata:
   hermes:
     tags: [Vendite, B2B, Presentazioni, Fiere, Brand]
-    related_skills: [onboarding-commerciale, preventivi, richieste-in-arrivo]
+    related_skills: [auto-rilevamento-commerciale, preventivi, richieste-in-arrivo, export-e-traduzione]
 ---
 
 # Schede commerciali, presentazioni e fiere
@@ -15,17 +15,19 @@ alle domande reali del cliente senza gergo vuoto.
 
 ## Prima di scrivere
 
-1. Parti dalla mappa del contesto aziendale e consulta la Conoscenza viva
-   (`company_brain_knowledge` via `tool_call`) e i documenti nel Brain
-   (`company_documents_search` via `tool_call`) per raccogliere schede prodotto,
-   cataloghi, certificazioni pubbliche e casi reali verificati. Adatta struttura
-   e contenuti al settore e ai deliverable reali dell'azienda.
+1. Parti dalla mappa del contesto aziendale e consulta la Conoscenza viva con
+   `company_brain_knowledge` (chiamata diretta) e i
+   documenti nel Brain (`company_documents_search` via `tool_call`) per
+   raccogliere schede prodotto, cataloghi, certificazioni pubbliche (verificate
+   con **ISO e Certificazioni**) e casi reali verificati. Adatta struttura e
+   contenuti al settore e ai deliverable reali dell'azienda.
 2. Controlla nel Brain la cartella `Identita e Brand` (`DESIGN.md`, logo,
    colori, voce) e le eventuali pagine condivise su identità e tono di voce:
    usale come fonte unica di stile. Se non esistono ancora, usa un layout pulito
    e neutro con il logo fornito dall'azienda.
 3. Non inventare mai numeri, certificazioni, clienti o prestazioni tecniche:
-   tutto ciò che manca va chiesto o lasciato esplicitamente da confermare.
+   tutto ciò che manca va chiesto (a **Ufficio Tecnico** o al responsabile) o
+   lasciato esplicitamente da confermare.
 
 ## Formati principali
 

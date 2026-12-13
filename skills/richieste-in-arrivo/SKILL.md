@@ -5,7 +5,7 @@ license: Proprietary
 metadata:
   hermes:
     tags: [Vendite, Contatti, Richieste, Risposta rapida]
-    related_skills: [preventivi, pipeline-e-follow-up, onboarding-commerciale, gestione-email]
+    related_skills: [auto-rilevamento-commerciale, preventivi, pipeline-e-follow-up, export-e-traduzione]
 ---
 
 # Richieste in arrivo
@@ -18,11 +18,13 @@ prima e bene.
 1. **Leggi e riassumi** in due righe: chi è, cosa chiede, quanto, dove, entro
    quando, da dove arriva.
 2. **Controlla il contesto condiviso e lo storico:** parti dalla mappa del
-   contesto aziendale, verifica nella Conoscenza viva (`company_brain_knowledge`
-   via `tool_call`) e nei documenti del Brain (`company_documents_search` via
-   `tool_call`) se è già cliente, quali linee di prodotto o servizi sono
-   pertinenti e quali regole di priorità o invio valgono; controlla anche il CRM
-   o `commerciale/pipeline.md` e la posta.
+   contesto aziendale, verifica nella Conoscenza viva con
+   `company_brain_knowledge` (chiamata diretta) e nei
+   documenti del Brain (`company_documents_search` via `tool_call`) se è già
+   cliente, quali linee di prodotto o servizi sono pertinenti e quali regole di
+   priorità o invio valgono; controlla anche il CRM, l'ERP, i database SQL in
+   sola lettura (`db_query` via `tool_call`), `commerciale/pipeline.md` e la
+   posta.
 3. **Dai una priorità** (seguendo eventuali criteri aziendali nel Brain, o in
    mancanza questo riferimento):
    - Alta: cliente esistente, importo rilevante per l'azienda, scadenza vicina,
@@ -35,11 +37,15 @@ prima e bene.
    - altrimenti prepara la bozza di risposta con le poche domande tecniche o
      commerciali davvero necessarie per un'offerta seria, adattate al tipo di
      prodotto o servizio dell'azienda;
-   - se la richiesta è già completa, prepara il preventivo con `preventivi`.
+   - se la richiesta è già completa, prepara il preventivo con `preventivi` (e
+     `export-e-traduzione` se estera);
+   - per fattibilità tecnica su misura coinvolgi **Ufficio Tecnico**, per tempi
+     di consegna e spedizioni **Operazioni e Logistica**, per attestati e
+     conformità **ISO e Certificazioni**.
 5. **Segnala** alla persona responsabile le richieste ad alta priorità subito,
    con il riassunto e la bozza di risposta.
-6. **Registra** il contatto nel CRM o in `commerciale/pipeline.md` con fonte,
-   stato e prossimo passo.
+6. **Registra** il contatto nel CRM (dopo conferma) o in
+   `commerciale/pipeline.md` con fonte, stato e prossimo passo.
 
 ## Se non è per noi
 
@@ -54,7 +60,3 @@ suggerisci a chi rivolgersi. Mai lasciarla senza risposta.
 - Non chiedere dati personali che non servono all'offerta.
 - Un contatto che arriva da una richiesta sua puoi ricontattarlo per quella
   richiesta; per messaggi promozionali successivi serve il suo consenso.
-- Se emergono attriti ricorrenti (per esempio moduli del sito senza dati chiave
-  o richieste perse tra più caselle), annotali in
-  `commerciale/miglioramenti-osservati.md` con data ed episodio senza bloccare
-  la risposta al cliente.

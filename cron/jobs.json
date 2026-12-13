@@ -2,11 +2,12 @@
   "jobs": [
     {
       "id": "d3bfb6b6ba11",
-      "name": "Richiami e richieste del giorno",
-      "prompt": "Controlla le richieste arrivate dall'ultimo controllo e le trattative con un richiamo previsto per oggi o scaduto, come dicono le skill richieste-in-arrivo e pipeline-e-follow-up. Prepara le risposte e i richiami, senza inviarli salvo i casi esplicitamente autorizzati nelle policy confermate della Conoscenza viva nel Brain. Rispondi con un messaggio breve: richieste nuove con priorità, richiami pronti da approvare, trattative senza prossimo passo. Se non hai accesso alla posta o la pipeline è vuota, dillo in una riga e indica cosa serve.",
+      "name": "Richieste nuove e richiami del giorno",
+      "prompt": "Rileva in autonomia le fonti collegate (posta, WhatsApp, CRM, ERP, database aziendali in sola lettura, Brain e Conoscenza viva) e l'eventuale pipeline locale commerciale/pipeline.md. Controlla le nuove richieste commerciali arrivate dall'ultimo controllo e le trattative con richiamo previsto per oggi o scaduto; prepara le bozze di risposta e di follow-up senza inviarle salvo categorie esplicitamente autorizzate nella Conoscenza viva confermata. Se non ci sono nuove richieste né richiami in scadenza o trattative scoperte, resta silenzioso (`[SILENT]`).",
       "skills": [
-        "pipeline-e-follow-up",
-        "richieste-in-arrivo"
+        "auto-rilevamento-commerciale",
+        "richieste-in-arrivo",
+        "pipeline-e-follow-up"
       ],
       "skill": "pipeline-e-follow-up",
       "model": null,
@@ -28,12 +29,12 @@
         "times": null,
         "completed": 0
       },
-      "enabled": true,
-      "state": "scheduled",
+      "enabled": false,
+      "state": "paused",
       "paused_at": null,
       "paused_reason": null,
-      "created_at": "2026-11-03T02:34:09.369267+01:00",
-      "next_run_at": "2026-11-03T09:00:00+01:00",
+      "created_at": "2026-12-14T09:00:00.000000+01:00",
+      "next_run_at": null,
       "last_run_at": null,
       "last_status": null,
       "last_error": null,
@@ -48,10 +49,12 @@
     },
     {
       "id": "f52c60a72c92",
-      "name": "Il punto delle vendite",
-      "prompt": "Prepara il punto della settimana sulle vendite come dice la skill pipeline-e-follow-up: richieste nuove e tempi di risposta, offerte inviate, vinte e perse con il motivo, pipeline aperta per stato e valore, le cinque trattative su cui agire e cosa aspetta un'approvazione. Distingui numeri certi e stime. Breve, leggibile dal telefono.",
+      "name": "Il punto settimanale delle vendite",
+      "prompt": "Rileva in autonomia CRM, ERP, database aziendali in sola lettura, posta, Brain e Conoscenza viva. Prepara il punto della settimana sulle vendite: richieste nuove e tempi di risposta, offerte inviate, vinte e perse con il motivo, pipeline aperta per stato e valore, le cinque trattative su cui agire e le approvazioni in attesa, distinguendo sempre numeri certi e stime. Se nella settimana non risultano movimenti commerciali, offerte aperte né decisioni pendenti, resta silenzioso (`[SILENT]`).",
       "skills": [
-        "pipeline-e-follow-up"
+        "auto-rilevamento-commerciale",
+        "pipeline-e-follow-up",
+        "preventivi"
       ],
       "skill": "pipeline-e-follow-up",
       "model": null,
@@ -73,12 +76,12 @@
         "times": null,
         "completed": 0
       },
-      "enabled": true,
-      "state": "scheduled",
+      "enabled": false,
+      "state": "paused",
       "paused_at": null,
       "paused_reason": null,
-      "created_at": "2026-11-03T02:34:09.384642+01:00",
-      "next_run_at": "2026-11-09T08:45:00+01:00",
+      "created_at": "2026-12-14T09:00:00.000000+01:00",
+      "next_run_at": null,
       "last_run_at": null,
       "last_status": null,
       "last_error": null,
@@ -93,10 +96,12 @@
     },
     {
       "id": "c13b2f659146",
-      "name": "Clienti da riattivare",
-      "prompt": "Trova i clienti che compravano spesso e non comprano da più del loro solito intervallo, come dice la skill pipeline-e-follow-up, e proponi per ciascuno un contatto con un motivo vero, da approvare. Rileggi anche commerciale/miglioramenti-osservati.md e, se ci sono attriti ricorrenti sostenuti da almeno 2 episodi datati non già chiusi da una decisione nel Brain, aggiungi in chiusura 1-3 proposte concrete di miglioramento di processo per il responsabile commerciale. Se non hai abbastanza dati su ordini e clienti, dillo e proponi da dove prenderli.",
+      "name": "Clienti da riattivare e riesame commerciale mensile",
+      "prompt": "Rileva in autonomia ERP, CRM, storico ordini in database SQL in sola lettura, Brain e Conoscenza viva. Individua i clienti abituali fermi oltre il loro normale intervallo di riacquisto e prepara bozze di contatto con un motivo reale, da approvare; riassumi eventuali motivi ricorrenti di offerte perse o scostamenti di listino da verificare con il responsabile commerciale e il CFO. Se non emergono clienti da riattivare né anomalie commerciali rilevanti, resta silenzioso (`[SILENT]`).",
       "skills": [
-        "pipeline-e-follow-up"
+        "auto-rilevamento-commerciale",
+        "pipeline-e-follow-up",
+        "riferimento-commerciale-e-incoterms"
       ],
       "skill": "pipeline-e-follow-up",
       "model": null,
@@ -118,12 +123,12 @@
         "times": null,
         "completed": 0
       },
-      "enabled": true,
-      "state": "scheduled",
+      "enabled": false,
+      "state": "paused",
       "paused_at": null,
       "paused_reason": null,
-      "created_at": "2026-11-03T02:34:09.392689+01:00",
-      "next_run_at": "2026-12-01T10:00:00+01:00",
+      "created_at": "2026-12-14T09:00:00.000000+01:00",
+      "next_run_at": null,
       "last_run_at": null,
       "last_status": null,
       "last_error": null,
@@ -137,5 +142,5 @@
       "workdir": null
     }
   ],
-  "updated_at": "2026-11-03T02:34:09.398387+01:00"
+  "updated_at": "2026-12-14T09:00:00+01:00"
 }

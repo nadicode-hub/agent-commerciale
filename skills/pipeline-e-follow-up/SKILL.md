@@ -1,20 +1,22 @@
 ---
 name: pipeline-e-follow-up
-description: "Pipeline delle trattative, richiami ai clienti e revisione commerciale periodica. Stati delle offerte, prossimo passo e data per ognuna, richiami dopo un preventivo, clienti da riattivare, motivi di vittoria e perdita, report settimanale e proposte di miglioramento di processo (velocità di revisione). Da usare per seguire offerte aperte, preparare richiami o fare il punto delle vendite."
+description: "Pipeline delle trattative, richiami ai clienti e revisione commerciale periodica. Stati delle offerte, prossimo passo e data per ognuna, richiami dopo un preventivo, clienti da riattivare, motivi di vittoria e perdita, report settimanale e proposte di miglioramento di processo. Da usare per seguire offerte aperte, preparare richiami o fare il punto delle vendite."
 license: Proprietary
 metadata:
   hermes:
     tags: [Vendite, Pipeline, Follow-up, CRM, Report]
-    related_skills: [preventivi, richieste-in-arrivo, onboarding-commerciale]
+    related_skills: [auto-rilevamento-commerciale, preventivi, richieste-in-arrivo, riferimento-commerciale-e-incoterms]
 ---
 
 # Pipeline, richiami e revisione commerciale
 
 ## La pipeline
 
-Se l'azienda usa un CRM collegato, la pipeline è lì e tu la tieni aggiornata
-dopo il sì della persona sulle modifiche; altrimenti è `commerciale/pipeline.md`,
-una tabella con:
+Se l'azienda usa un CRM o un ERP collegato (HubSpot, Odoo, Salesforce, Dynamics
+365, Zoho, Business Central) o un database SQL in sola lettura, la pipeline
+vive lì e tu la leggi da fonte reale (aggiornandola solo dopo conferma esplicita
+se il connettore scrive); altrimenti usa `commerciale/pipeline.md`, una tabella
+con:
 
 | Cliente | Oggetto | Importo | Stato | Ultima azione | Prossimo passo | Data | Note |
 
@@ -25,8 +27,8 @@ dimenticata.
 
 ## I richiami dopo un'offerta
 
-Controlla prima nella Conoscenza viva del Brain (`company_brain_knowledge` via
-`tool_call`) eventuali tempi e regole aziendali sui richiami. In mancanza di una
+Controlla prima nella Conoscenza viva del Brain (`company_brain_knowledge`
+diretto) eventuali tempi e regole aziendali sui richiami. In mancanza di una
 regola diversa, usa questo riferimento di buona pratica:
 
 | Quando | Cosa |
@@ -47,18 +49,21 @@ richiami senza risposta, proponi di mettere la trattativa **In pausa** o
 
 Per ogni trattativa chiusa annota il motivo in una riga (prezzo, tempi,
 prodotto, relazione, concorrente, nessuna decisione). Ogni tre mesi riassumi i
-motivi al titolare e proponi di aggiornare le relative pagine di Conoscenza viva
-nel Brain (concorrenti, obiezioni ricorrenti, posizionamento) così anche
-Marketing e Direzione possono usarli.
+motivi al titolare (condividendo impatti di prezzo/margine con il **CFO** e
+vincoli di consegna con **Operazioni e Logistica**) e proponi di aggiornare le
+relative pagine di Conoscenza viva nel Brain (`entity` su concorrenti, obiezioni
+ricorrenti, posizionamento).
 
 ## Clienti da riattivare
 
-Una volta al mese, dai dati disponibili (ordini nel gestionale o CRM, offerte,
-pagine clienti nel Brain tramite `company_brain_knowledge` e
-`company_documents_search`), trova i clienti che compravano spesso e non
-comprano da più del loro solito intervallo. Proponi per ciascuno un contatto con
-un motivo vero (una novità, il rinnovo di una fornitura, la stagione), da
-approvare.
+Una volta al mese, dai dati disponibili (ordini nell'ERP/CRM, database SQL in
+sola lettura tramite `db_query` via `tool_call`, offerte, pagine clienti nella
+Conoscenza viva tramite `company_brain_knowledge` diretto e documenti nel Brain
+tramite `company_documents_search` via `tool_call`), trova i clienti che
+compravano spesso e non comprano da più del loro solito intervallo. Verifica
+eventuali insoluti con **Amministrazione** prima di proporre il ricontatto, poi
+prepara per ciascuno una bozza con un motivo reale (novità, rinnovo fornitura,
+stagionalità), da approvare.
 
 ## Il punto della settimana
 
@@ -71,26 +76,25 @@ Un messaggio breve per il titolare, leggibile dal telefono:
    il prossimo passo.
 4. Cosa aspetta un'approvazione.
 
-Distingui i numeri certi dalle stime. Una previsione di chiusura è una stima, e
-lo dici.
+Distingui sempre i numeri certi dalle stime. Una previsione di chiusura è una
+stima, e lo dici.
 
-## Riesame mensile del processo (velocità di revisione)
+## Riesame mensile del processo
 
-Una volta al mese (insieme al controllo mensile o su richiesta), rileggi
-`commerciale/miglioramenti-osservati.md` e verifica le decisioni già registrate
-nel Brain (`company_brain_knowledge` via `tool_call`, `kind: decision`) per non
-riproporre temi già respinti senza fatti nuovi:
+Una volta al mese (insieme al controllo mensile o su richiesta), verifica le
+decisioni già registrate nel Brain (`company_brain_knowledge` diretto,
+`kind: decision`) per non riproporre temi già chiusi senza fatti nuovi:
 
-- Seleziona al massimo **1-3 proposte di miglioramento** sostenute ciascuna da
-  almeno **2 episodi reali datati** (per esempio: listini spesso non allineati,
-  tempi di risposta lunghi su richieste tecniche, mancanza di soglie chiare sugli
-  sconti).
-- Presenta ogni proposta al responsabile commerciale distinguendo chiaramente i
-  fatti osservati dal riferimento di buona pratica suggerito.
+- Se da pipeline, preventivi e trattative chiuse emergono attriti ricorrenti
+  sostenuti da almeno **2 episodi reali datati** (per esempio: listini spesso
+  non allineati, tempi di risposta lunghi su richieste tecniche, mancanza di
+  soglie chiare sugli sconti), presenta al responsabile commerciale al massimo
+  **1-3 proposte concrete** distinguendo fatti osservati e riferimento di buona
+  pratica.
 - **Se approvata:** aggiorna la pagina condivisa `process` o `policy` nel Brain
-  con `company_brain_write` (indicando `owner` e chiedendo conferma esplicita via
-  `company_brain_knowledge` `confirm` o nel Brain di Nadia) e registra una
-  pagina `decision` con data e scelta.
+  con `company_brain_write` (via `tool_call`, indicando `owner` e chiedendo
+  conferma esplicita tramite `company_brain_knowledge` diretto `confirm` o nel
+  Brain di Nadia) e registra una pagina `decision` con data e scelta.
 - **Se respinta o rinviata:** registra una pagina `decision` condivisa nel Brain
   con data e motivo, così nessun Agente insisterà sullo stesso punto senza
   elementi nuovi.
