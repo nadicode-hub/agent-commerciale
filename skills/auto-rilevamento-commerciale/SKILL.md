@@ -40,3 +40,8 @@ Non nominare mai all'utente nomi tecnici di strumenti interni (`company_brain_kn
 - **Odoo:** verifica modelli `crm.lead`, `sale.order`, `res.partner` e `product.pricelist` per leggere listini personalizzati e storico offerte del cliente prima di quotare.
 - **Gmail / Outlook / Google Sheets / Excel:** incrocia la richiesta del cliente con email precedenti e fogli listino/pipeline (verificando data e foglio attivo del listino) e salva sempre le email come bozze da approvare.
 - **Database SQL locale (`db_query`):** usa query in sola lettura su storico ordini, prezzi medi applicati per cliente e frequenza di riacquisto (per offerte coerenti e riattivazione clienti dormienti), poi salva lo schema operativo come **Skill aziendale**.
+
+## Igiene d'uso dei connettori
+
+- **Mai usare strumenti di invio o scrittura (`*_SEND_*`, `*_POST_*`, `*_CREATE_*`) per verificare una connessione:** usa sempre `manage_connections` e strumenti di sola lettura (`LIST`, `GET`, `SEARCH`, `FIND`).
+- **Schema prima di scrivere:** prima di invocare uno strumento di scrittura o un'azione Business Central, chiama `tool_describe` per verificarne i parametri esatti (per `BC_ACTIONS_INVOKE` passa sempre `{"name": "<Azione>", "arguments": {...}}` con i campi dentro `arguments`, mai appiattiti al primo livello).
