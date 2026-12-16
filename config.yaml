@@ -5,12 +5,12 @@ plugins:
   - scrittura-italiana
   - public-holidays
 model:
-  default: anthropic/claude-haiku-5.5
+  default: anthropic/claude-sonnet-5.5
 fallback_providers:
 - provider: nadicode-api
   model: openai/gpt-6.2-sol
 - provider: nadicode-api
   model: google/gemini-4-neon
 agent:
-  reasoning_effort: medium
+  reasoning_effort: high
   max_turns: 200
